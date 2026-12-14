@@ -1,0 +1,70 @@
+tabel,kolom,n_missing,pct_missing,n_unik,tipe_data,tipe_campuran,spasi_berlebih,varian_kapitalisasi/spasi,"placeholder(-,?,dll)"
+data_rekam_medis,Nomor RM,0,0.0,300,str:312,False,2,0,0
+data_rekam_medis,Nama lengkap,0,0.0,278,str:312,False,7,5,0
+data_rekam_medis,Tanggal lahir,11,3.5,287,"datetime:212, str:89",True,0,0,1
+data_rekam_medis,Umur (tahun),7,2.2,71,"int:290, str:15",True,0,0,2
+data_rekam_medis,Jenis kelamin,3,1.0,14,str:309,False,7,6,1
+data_rekam_medis,Alamat,13,4.2,52,str:299,False,0,9,1
+data_rekam_medis,No. HP,7,2.2,290,"int:160, str:145",True,0,0,2
+data_rekam_medis,Pekerjaan,16,5.1,39,str:296,False,7,15,5
+data_rekam_medis,Tanggal kunjungan pertama,6,1.9,221,"datetime:226, str:80",True,0,0,0
+data_rekam_medis,Keluhan utama,9,2.9,30,str:303,False,15,17,5
+data_rekam_medis,Sejak kapan keluhan dirasakan,12,3.8,15,str:300,False,11,9,3
+data_rekam_medis,Lokasi keluhan,11,3.5,21,str:301,False,10,9,3
+data_rekam_medis,Tingkat nyeri (0–10),12,3.8,17,"int:292, str:7, float:1",True,0,0,4
+data_rekam_medis,Keluhan penyerta,11,3.5,18,str:301,False,9,10,3
+data_rekam_medis,Riwayat penyakit dahulu,12,3.8,21,str:300,False,9,11,2
+data_rekam_medis,Riwayat alergi,12,3.8,23,str:300,False,13,13,3
+data_rekam_medis,Obat yang sedang dikonsumsi,10,3.2,18,str:302,False,12,10,4
+data_rekam_medis,Riwayat terapi sebelumnya,12,3.8,19,str:300,False,12,12,2
+data_rekam_medis,Tekanan darah (mmHg),9,2.9,260,str:303,False,0,1,14
+data_rekam_medis,Nadi (x/menit),7,2.2,67,"int:277, str:28",True,0,0,3
+data_rekam_medis,Suhu (°C),10,3.2,34,"float:253, str:30, int:19",True,0,0,6
+data_rekam_medis,Pemeriksaan fisik,9,2.9,14,str:303,False,10,7,5
+data_rekam_medis,Pemeriksaan lidah / nadi,10,3.2,17,str:302,False,8,11,6
+data_rekam_medis,Diagnosis kerja / diagnosis TCM,7,2.2,22,str:305,False,12,14,7
+data_rekam_medis,Jenis terapi,9,2.9,25,str:303,False,12,12,5
+data_rekam_medis,Nama layanan,12,3.8,41,str:300,False,9,18,3
+data_rekam_medis,Titik akupunktur / area tindakan,12,3.8,23,str:300,False,5,11,5
+data_rekam_medis,Jumlah jarum,35,11.2,67,"int:263, str:14",True,0,0,5
+data_rekam_medis,Durasi terapi (menit),5,1.6,27,"int:290, str:17",True,0,0,4
+data_rekam_medis,Electroacupuncture,6,1.9,16,str:306,False,3,6,6
+data_rekam_medis,Moxibustion,9,2.9,12,str:303,False,2,4,3
+data_rekam_medis,Tindakan tambahan,9,2.9,24,str:303,False,15,13,5
+data_rekam_medis,Tarif layanan (Rp),8,2.6,42,"int:266, str:38",True,0,0,1
+data_rekam_medis,Biaya home service (Rp),9,2.9,13,"int:281, str:22",True,5,0,8
+data_rekam_medis,Respons pasien setelah terapi,10,3.2,19,str:302,False,8,12,4
+data_rekam_medis,Perubahan keluhan,9,2.9,14,str:303,False,10,9,5
+data_rekam_medis,Efek samping / reaksi,10,3.2,17,str:302,False,12,11,4
+data_rekam_medis,Rencana terapi berikutnya,14,4.5,14,str:298,False,8,9,1
+data_rekam_medis,Edukasi pasien,12,3.8,19,str:300,False,12,12,4
+data_rekam_medis,Persetujuan tindakan,8,2.6,10,str:304,False,4,4,1
+data_rekam_medis,Nama pasien untuk validasi,8,2.6,266,str:304,False,14,4,1
+data_rekam_medis,Tanda tangan pasien,9,2.9,7,str:303,False,0,1,13
+data_rekam_medis,Nama terapis,6,1.9,15,str:306,False,6,7,1
+data_rekam_medis,Tanda tangan terapis,11,3.5,7,str:301,False,0,1,8
+data_rekam_medis,Tanggal validasi,16,5.1,208,"datetime:226, str:70",True,0,0,3
+data_transaksi,ID Transaksi,0,0.0,549,str:557,False,0,0,0
+data_transaksi,Nomor RM,0,0.0,311,str:557,False,7,7,0
+data_transaksi,Nama Customer,9,1.6,313,str:548,False,42,26,2
+data_transaksi,Tanggal Transaksi,10,1.8,338,"datetime:422, str:125",True,0,0,1
+data_transaksi,Tanggal Kunjungan,5,0.9,333,"datetime:425, str:127",True,0,0,4
+data_transaksi,Nama Layanan,9,1.6,50,str:548,False,25,28,2
+data_transaksi,Jumlah Layanan,0,0.0,6,int:557,False,0,0,0
+data_transaksi,Tarif Layanan (Rp),12,2.2,56,"int:474, str:71",True,0,0,5
+data_transaksi,Biaya Home Service (Rp),15,2.7,15,"int:502, str:40",True,13,0,11
+data_transaksi,Total Pembayaran (Rp),7,1.3,76,"int:488, str:62",True,0,0,7
+data_transaksi,Metode Pembayaran,21,3.8,30,str:536,False,16,15,7
+data_transaksi,Status Pembayaran,9,1.6,15,str:548,False,21,5,2
+data_transaksi,Jumlah Dibayar (Rp),10,1.8,92,"int:498, str:49",True,0,0,5
+data_transaksi,Sisa Pembayaran (Rp),12,2.2,43,"int:524, str:21",True,0,0,15
+data_transaksi,Nama Terapis,10,1.8,19,str:547,False,12,10,1
+data_transaksi,Keterangan,24,4.3,12,str:533,False,16,7,3
+data_pelanggan,No.,0,0.0,561,int:569,False,0,0,0
+data_pelanggan,Nama,0,0.0,298,str:569,False,19,19,0
+data_pelanggan,Alamat,19,3.3,76,str:550,False,0,12,4
+data_pelanggan,Kontak,13,2.3,438,"int:300, str:256",True,0,0,4
+data_pelanggan,Usia,12,2.1,84,"int:531, str:26",True,0,0,6
+data_pelanggan,Jenis Layanan,8,1.4,50,str:561,False,28,28,3
+data_pelanggan,Tanggal Booking,12,2.1,353,"datetime:426, str:131",True,0,0,5
+data_pelanggan,Jam Booking,16,2.8,66,"time:484, str:69",True,0,0,2

@@ -1,0 +1,44 @@
+tabel,jenis_masalah,jumlah,detail
+data_rekam_medis,Baris duplikat penuh,8,
+data_rekam_medis,Tipe data campuran,1,Tanggal lahir
+data_rekam_medis,Tipe data campuran,1,Umur (tahun)
+data_rekam_medis,Tipe data campuran,1,No. HP
+data_rekam_medis,Tipe data campuran,1,Tanggal kunjungan pertama
+data_rekam_medis,Tipe data campuran,1,Tingkat nyeri (0–10)
+data_rekam_medis,Tipe data campuran,1,Nadi (x/menit)
+data_rekam_medis,Tipe data campuran,1,Suhu (°C)
+data_rekam_medis,Tipe data campuran,1,Jumlah jarum
+data_rekam_medis,Tipe data campuran,1,Durasi terapi (menit)
+data_rekam_medis,Tipe data campuran,1,Tarif layanan (Rp)
+data_rekam_medis,Tipe data campuran,1,Biaya home service (Rp)
+data_rekam_medis,Tipe data campuran,1,Tanggal validasi
+data_rekam_medis,Missing >= 5%,16,Pekerjaan (5.1%)
+data_rekam_medis,Missing >= 5%,35,Jumlah jarum (11.2%)
+data_rekam_medis,Missing >= 5%,16,Tanggal validasi (5.1%)
+data_transaksi,Baris duplikat penuh,8,
+data_transaksi,Tipe data campuran,1,Tanggal Transaksi
+data_transaksi,Tipe data campuran,1,Tanggal Kunjungan
+data_transaksi,Tipe data campuran,1,Tarif Layanan (Rp)
+data_transaksi,Tipe data campuran,1,Biaya Home Service (Rp)
+data_transaksi,Tipe data campuran,1,Total Pembayaran (Rp)
+data_transaksi,Tipe data campuran,1,Jumlah Dibayar (Rp)
+data_transaksi,Tipe data campuran,1,Sisa Pembayaran (Rp)
+data_pelanggan,Baris duplikat penuh,8,
+data_pelanggan,Tipe data campuran,1,Kontak
+data_pelanggan,Tipe data campuran,1,Usia
+data_pelanggan,Tipe data campuran,1,Tanggal Booking
+data_pelanggan,Tipe data campuran,1,Jam Booking
+data_rekam_medis,Nomor RM duplikat (setelah standardisasi),12,
+data_rekam_medis,Nomor RM format tidak baku,9,
+data_transaksi,ID Transaksi duplikat,8,
+data_transaksi,Nomor RM tidak ada di rekam medis,2,
+data_transaksi,Jumlah layanan <= 0 atau > 12,2,
+data_transaksi,Total Pembayaran (Rp): negatif,2,
+data_transaksi,Sisa Pembayaran (Rp): negatif,7,
+data_rekam_medis,"Tingkat nyeri (0–10): di luar rentang (0, 10)",4,
+data_rekam_medis,"Umur (tahun): di luar rentang (0, 100)",4,
+data_rekam_medis,"Jumlah jarum: di luar rentang (0, 120)",4,
+data_rekam_medis,"Durasi terapi (menit): di luar rentang (10, 180)",5,
+data_rekam_medis,"Nadi (x/menit): di luar rentang (40, 200)",5,
+data_rekam_medis,Tanggal lahir di masa depan / tidak masuk akal,4,
+data_rekam_medis,Tanggal kunjungan pertama: di luar 2025-01-01..hari ini,2,

@@ -1,0 +1,60 @@
+kolom,nilai,jumlah
+jenis_kelamin,Perempuan,189
+jenis_kelamin,Laki-laki,107
+jenis_kelamin,,4
+pekerjaan,Ibu rumah tangga,48
+pekerjaan,Guru,26
+pekerjaan,Belum bekerja,25
+pekerjaan,Tenaga kesehatan,22
+pekerjaan,Pengemudi,20
+pekerjaan,Pedagang,18
+pekerjaan,,18
+pekerjaan,Karyawan toko,16
+pekerjaan,Pensiunan,15
+pekerjaan,Buruh,15
+pekerjaan,Anak / balita,14
+pekerjaan,Pelajar / mahasiswa,14
+pekerjaan,Pegawai swasta,13
+pekerjaan,PNS,13
+pekerjaan,Wiraswasta,8
+keluhan_utama,Keluhan perawatan kulit wajah,84
+keluhan_utama,Keluhan program pembentukan tubuh,40
+keluhan_utama,Gangguan tidur,28
+keluhan_utama,Pijat bayi dan anak,24
+keluhan_utama,Sakit kepala tegang,22
+keluhan_utama,Keluhan relaksasi otot,22
+keluhan_utama,Nyeri lutut,21
+keluhan_utama,Nyeri punggung bawah,19
+keluhan_utama,Kesemutan tangan,17
+keluhan_utama,,14
+keluhan_utama,Nyeri leher dan bahu,9
+jenis_terapi,Akupunktur Badan,72
+jenis_terapi,Akupunktur Wajah,54
+jenis_terapi,Akupunktur Slimming,40
+jenis_terapi,Pijat,39
+jenis_terapi,Laserpunktur,23
+jenis_terapi,Facial,19
+jenis_terapi,Bekam,15
+jenis_terapi,,14
+jenis_terapi,Totok Wajah,13
+jenis_terapi,Massage,9
+jenis_terapi,Massage + Totok Wajah,2
+nama_layanan,Akupunktur Badan - Keluhan Sedang,39
+nama_layanan,Laserpunktur,26
+nama_layanan,Akupunktur Badan - Keluhan Ringan,24
+nama_layanan,Pijat Bayi dan Anak,23
+nama_layanan,Akupunktur Wajah - Basic Treatment,22
+nama_layanan,Akupunktur Slimming - Perut,16
+nama_layanan,Totok Wajah,16
+nama_layanan,Pijat Dewasa,15
+nama_layanan,,14
+nama_layanan,Akupunktur Slimming - Full Body (Complete),12
+nama_layanan,Akupunktur Wajah - Advanced Lifting,12
+nama_layanan,Akupunktur Wajah - Essential Rejuvenation,11
+nama_layanan,Facial 60 Menit,10
+nama_layanan,Akupunktur Badan - Keluhan Kompleks,9
+nama_layanan,Bekam Basah,9
+nama_terapis,Terapis B,118
+nama_terapis,Terapis C,89
+nama_terapis,Terapis A,87
+nama_terapis,,6

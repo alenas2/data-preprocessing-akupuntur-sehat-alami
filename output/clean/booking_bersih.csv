@@ -1,0 +1,562 @@
+﻿no_sumber,nama,alamat,kontak,usia,jenis_layanan,tanggal_booking,jam_booking,pasien_ada_di_rm,bulan
+1,Sari Halim,Genteng,6281273776763,62,Laserpunktur,2026-01-03,10:30,True,2026-01
+2,Sari Halim,Genteng,6281273776763,62,Laserpunktur,2026-01-06,13:00,True,2026-01
+3,Tika Wulandari,Bubutan,6282135887280,27,Laserpunktur,2026-01-06,15:30,True,2026-01
+4,Tono Prasetyo,Karangpilang,,33,Facial 30 Menit,2026-01-07,14:30,True,2026-01
+5,Ayu Mahendra,Lakarsantri,6287718422068,,Akupunktur Slimming - Perut,2026-01-08,13:30,True,2026-01
+6,Arka Setiawan,Mulyorejo,6285230656736,0,Pijat Bayi dan Anak,2026-01-10,11:30,True,2026-01
+7,Anisa Purnomo,Driyorejo,6285780796625,63,Akupunktur Badan - Keluhan Ringan,,16:00,True,
+8,Mira Kusuma,Genteng,6281308648091,44,Akupunktur Badan - Keluhan Sedang,2026-01-11,11:30,True,2026-01
+9,Sari Halim,Genteng,6281273776763,62,Laserpunktur,2026-01-12,11:00,True,2026-01
+10,Yusuf Saputra,Wonokromo,6282116443223,53,Akupunktur Badan - Keluhan Kompleks,2026-01-12,15:30,True,2026-01
+11,Eka Mahendra,Kenjeran,6287809165358,43,Facial 30 Menit,2026-01-13,10:00,True,2026-01
+12,Arka Setiawan,Mulyorejo,6285230656736,4,Pijat Bayi dan Anak,2026-01-15,15:00,True,2026-01
+13,Tika Wulandari,Bubutan,6282135887280,27,Laserpunktur,2026-01-16,11:30,True,2026-01
+14,Yoga Halim,Sambikerep,6287770832895,47,Akupunktur Badan - Keluhan Sedang,2026-01-16,13:00,True,2026-01
+15,Mira Kusuma,Genteng,,44,Akupunktur Badan - Keluhan Sedang,2026-01-17,09:00,True,2026-01
+16,Yusuf Saputra,Wonokromo,6282116443223,53,,2026-01-20,16:30,True,2026-01
+17,Yoga Halim,Sambikerep,6287770832895,47,Akupunktur Badan - Keluhan Sedang,2026-01-20,15:00,True,2026-01
+18,Winda Susanto,Genteng,6285773333380,42,Pijat Dewasa,2026-01-20,,True,2026-01
+19,Ayu Mahendra,Lakarsantri,6287718422068,39,Akupunktur Slimming - Perut,2026-01-21,11:30,True,2026-01
+20,Gilang Santoso,,6287735701050,29,Akupunktur Badan - Keluhan Sedang,2026-01-21,14:30,True,2026-01
+21,Ayu Mahendra,Lakarsantri,6287718422068,39,Akupunktur Slimming - Perut,2026-01-22,14:30,True,2026-01
+22,Winda Susanto,Genteng,6285773333380,42,Pijat Dewasa,2026-01-22,10:00,True,2026-01
+23,Sari Halim,Genteng,6281273776763,62,Laserpunktur,2026-01-23,12:00,True,2026-01
+24,Mira Kusuma,Genteng,6281308648091,44,Akupunktur Badan - Keluhan Sedang,2026-01-23,09:30,True,2026-01
+25,Teguh Hartono,,,28,Akupunktur Badan - Keluhan Ringan,2026-01-25,12:30,True,2026-01
+26,Arka Setiawan,Mulyorejo,6285230656736,4,Pijat Bayi dan Anak,2026-01-29,10:00,True,2026-01
+27,Tika Wulandari,Bubutan,6282135887280,27,Laserpunktur,2026-01-29,12:00,True,2026-01
+28,Gilang Santoso,Sukomanunggal,6287735701050,,Akupunktur Badan - Keluhan Sedang,2026-01-29,16:00,True,2026-01
+29,Hadi Siregar,Darmo,6282297341595,38,Laserpunktur,2026-01-30,14:00,True,2026-01
+30,Yoga Halim,Sambikerep,6287770832895,47,Akupunktur Badan - Keluhan Sedang,2026-01-31,09:30,True,2026-01
+31,Mira Kusuma,Genteng,6281308648091,44,Akupunktur Badan - Keluhan Sedang,2026-02-02,14:00,True,2026-02
+32,Tono Prasetyo,Karangpilang,6281324731400,,Facial 30 Menit,2026-02-03,,True,2026-02
+33,Winda Susanto,,6285773333380,42,Pijat Dewasa,2026-02-03,11:30,True,2026-02
+34,Tari Wulandari,Genteng,6285226809066,40,Akupunktur Wajah - Essential Rejuvenation,2026-02-06,11:30,True,2026-02
+35,Tika Wulandari,,6282135887280,27,Laserpunktur,2026-02-08,11:30,True,2026-02
+36,Citra Anggraini,Wonocolo,6281357659293,28,Laserpunktur,2026-02-08,16:00,True,2026-02
+37,Dewi Wijaya,Dukuh Pakis,6282180141565,29,Akupunktur Slimming - Full Body (Complete),2026-02-10,13:30,True,2026-02
+38,Dian Utami,Dukuh Pakis,6285746696078,37,Facial 30 Menit,2026-02-10,13:30,True,2026-02
+39,Tika Wulandari,Bubutan,6282135887280,27,Laserpunktur,2026-02-12,15:30,True,2026-02
+40,Raka Wibowo,Wonocolo,6287897624716,3,Pijat Bayi dan Anak,2026-02-12,09:30,True,2026-02
+41,Maya Permata,Tenggilis Mejoyo,6285778893198,32,Akupunktur Slimming - Full Body (Complete),2026-02-12,12:00,True,2026-02
+42,Rina Santoso,Lakarsantri,6287862323952,32,Akupunktur Badan - Keluhan Kompleks,2026-02-15,12:30,True,2026-02
+43,Anisa Utami,Gayungan,6285786824999,24,Akupunktur Slimming - Lengan,2026-02-16,12:00,True,2026-02
+44,Raka Wibowo,,6287897624716,3,Pijat Bayi dan Anak,2026-02-17,11:00,True,2026-02
+45,Maya Anggraini,Darmo,6285770530641,56,Akupunktur Badan - Keluhan Sedang,2026-02-17,13:00,True,2026-02
+46,Tari Wulandari,Genteng,,40,Akupunktur Wajah - Essential Rejuvenation,2026-02-19,11:00,True,2026-02
+47,Intan Hidayat,Sawahan,6281343042681,46,Bekam Kering,2026-02-22,09:30,True,2026-02
+48,Arka Setiawan,Mulyorejo,6285230656736,4,Pijat Bayi dan Anak,2026-02-23,13:00,True,2026-02
+49,Winda Rahmawati,Lakarsantri,6287774742891,48,Laserpunktur,2026-02-24,09:00,True,2026-02
+50,Yanti Hartono,Sukomanunggal,6281225533332,46,Facial 30 Menit,2026-02-24,10:30,True,2026-02
+51,Vina Siregar,Gayungan,6287883816861,27,Akupunktur Slimming - Perut,2026-02-25,11:00,True,2026-02
+52,Bagas Setiawan,Sukolilo,6281339097269,62,Laserpunktur,2026-02-28,13:30,True,2026-02
+53,Yusuf Saputra,Tandes,6287862907305,,Massage Full Body,2026-02-28,11:00,True,2026-02
+54,Gita Hartono,Darmo,6287889133592,33,Akupunktur Wajah - Essential Rejuvenation,2026-02-28,15:00,True,2026-02
+55,Vina Siregar,Gayungan,6287883816861,27,Akupunktur Slimming - Perut,2026-03-03,10:30,True,2026-03
+56,Novi Amalia,Tandes,6282268480386,29,Totok Wajah,2026-03-03,10:30,True,2026-03
+57,Tono Santoso,Wonokromo,6282127032580,62,Massage Full Body,2026-03-03,11:00,True,2026-03
+58,Intan Handoko,Jambangan,6282112877801,35,Bekam Basah,2026-03-07,16:30,True,2026-03
+59,Eko Maulana,Bubutan,6282261515347,49,Akupunktur Badan - Keluhan Kompleks,2026-03-08,10:30,True,2026-03
+60,Intan Handoko,Jambangan,6282112877801,35,Bekam Basah,2026-03-10,15:00,True,2026-03
+61,Dian Hartono,Bubutan,6285258580969,52,Pijat Dewasa,2026-03-10,15:30,True,2026-03
+62,Dian Hartono,Bubutan,6285258580969,52,Akupunktur Badan - Keluhan Ringan,2026-03-10,14:00,True,2026-03
+63,Intan Wibowo,Rungkut,6287732357524,34,Akupunktur Badan - Keluhan Ringan,2026-03-11,14:30,True,2026-03
+64,Putri Maulana,Gayungan,6285253434750,54,Akupunktur Badan - Keluhan Sedang,2026-03-12,10:30,True,2026-03
+65,Vina Siregar,Gayungan,6287883816861,27,Akupunktur Slimming - Perut,2026-03-13,13:30,True,2026-03
+66,Putri Maulana,Gayungan,6285253434750,54,Laserpunktur,2026-03-14,14:30,True,2026-03
+67,Intan Wibowo,Rungkut,6287732357524,34,Akupunktur Badan - Keluhan Ringan,2026-03-16,15:30,True,2026-03
+68,Tono Santoso,Wonokromo,6282127032580,62,Massage Full Body,2026-03-18,13:30,True,2026-03
+69,Putri Maulana,Gayungan,6285253434750,54,Laserpunktur,2026-03-19,11:30,True,2026-03
+70,Dian Hartono,Bubutan,6285258580969,52,Akupunktur Badan - Keluhan Ringan,2026-03-20,09:00,True,2026-03
+71,Vina Siregar,Gayungan,6287883816861,27,Akupunktur Slimming - Perut,2026-03-25,10:30,True,2026-03
+72,Novi Amalia,Tandes,6282268480386,29,Totok Wajah,2026-03-27,11:00,True,2026-03
+73,Putri Maulana,Gayungan,6285253434750,54,Laserpunktur,2026-03-27,13:00,True,2026-03
+74,Yanti Hartono,Sukomanunggal,6281225533332,46,Facial 30 Menit,2026-03-29,15:00,True,2026-03
+75,Putri Maulana,Gayungan,6285253434750,54,Akupunktur Badan - Keluhan Sedang,2026-04-01,09:30,True,2026-04
+76,Siti Permata,Wonocolo,,32,Akupunktur Badan - Keluhan Ringan,2026-04-01,15:30,True,2026-04
+77,Wulan Anggraini,Asemrowo,6288170829188,31,Pijat Dewasa,2026-04-01,16:00,True,2026-04
+78,Yanti Siregar,Kenjeran,6282210412164,45,Akupunktur Wajah - Basic Treatment,2026-04-01,14:30,True,2026-04
+79,Tika Sulistyo,Jambangan,6287740796841,47,Akupunktur Wajah - Advanced Lifting,2026-04-01,10:30,True,2026-04
+80,Siti Permata,Wonocolo,,32,Pijat Dewasa,2026-04-02,16:30,True,2026-04
+81,Gita Hartono,Darmo,6287889133592,,Akupunktur Wajah - Essential Rejuvenation,2026-04-04,15:00,True,2026-04
+82,Gita Wibowo,Karangpilang,6285708877319,71,Akupunktur Badan - Keluhan Kompleks,2026-04-05,13:30,True,2026-04
+83,Sari Wulandari,Genteng,6287822154346,26,Akupunktur Slimming - Perut,2026-04-05,09:30,True,2026-04
+84,Zahra Setiawan,Lakarsantri,6285764171612,32,Akupunktur Badan - Keluhan Ringan,2026-04-06,16:00,True,2026-04
+85,Maya Prasetyo,Kenjeran,6288171789322,41,Akupunktur Wajah - Ultimate Full Face,2026-04-07,10:30,True,2026-04
+86,Salsa Susanto,Jambangan,6281208055605,55,Bekam Kering,2026-04-08,13:30,True,2026-04
+87,Sari Wulandari,Genteng,6287822154346,26,Akupunktur Slimming - Lengan,2026-04-12,12:00,True,2026-04
+88,Tono Mahendra,Sukolilo,6281270274088,39,Akupunktur Wajah - Essential Rejuvenation,2026-04-14,10:00,True,2026-04
+89,Wulan Kurniawan,Wonocolo,6288101444641,36,Akupunktur Slimming - Perut,,,True,
+90,Dimas Hartono,Sawahan,6285790367990,45,Akupunktur Badan - Keluhan Kompleks,2026-04-17,14:30,True,2026-04
+91,Sari Wulandari,,6287822154346,26,Akupunktur Slimming - Lengan,2026-04-18,09:30,True,2026-04
+92,Eko Pratama,Sambikerep,6282154657917,30,Massage Full Body,2026-04-18,09:00,True,2026-04
+93,Dimas Hartono,Sawahan,6285790367990,45,Akupunktur Badan - Keluhan Kompleks,2026-04-19,09:00,True,2026-04
+94,Bima Maulana,Dukuh Pakis,6281380213694,7,Pijat Bayi dan Anak,2026-04-19,09:30,True,2026-04
+95,Aurel Wijaya,Mulyorejo,6285273019129,5,Pijat Bayi dan Anak,2026-04-19,10:30,True,2026-04
+96,Rudi Nugroho,Jambangan,6285297138580,48,Totok Wajah,2026-04-21,15:00,True,2026-04
+97,Sari Wulandari,Genteng,6287822154346,26,Akupunktur Slimming - Lengan,2026-04-22,12:00,True,2026-04
+98,Eko Pratama,Sambikerep,6282154657917,30,Massage Full Body,2026-04-22,11:30,True,2026-04
+99,Bambang Wibowo,Asemrowo,6287834782033,58,,2026-04-23,16:00,True,2026-04
+100,Nanda Budiman,Darmo,6285727203046,48,Akupunktur Badan - Keluhan Ringan,2026-04-23,15:30,True,2026-04
+101,Ayu Santoso,Driyorejo,6281351858143,43,Akupunktur Badan - Keluhan Ringan,2026-04-24,10:30,True,2026-04
+102,Bambang Wibowo,Asemrowo,6287834782033,58,Laserpunktur,2026-04-25,14:00,True,2026-04
+103,Nanda Budiman,Darmo,6285727203046,48,Akupunktur Badan - Keluhan Ringan,2026-04-27,11:30,True,2026-04
+104,Zahra Firmansyah,Sambikerep,,22,Akupunktur Slimming - Paha,2026-04-27,09:00,True,2026-04
+105,Putra Setiawan,Sambikerep,6285246818651,,Akupunktur Badan - Keluhan Sedang,,11:30,True,
+106,Rani Mahendra,Gedangan,6281315594585,35,Akupunktur Wajah - Basic Treatment,2026-04-28,13:30,True,2026-04
+107,Nurul Wijaya,Genteng,6282110200710,,Akupunktur Wajah - Ultimate Full Face,2026-04-28,10:00,True,2026-04
+108,Sari Wulandari,Genteng,6287822154346,26,Akupunktur Slimming - Lengan,2026-04-29,09:30,True,2026-04
+109,Rudi Nugroho,Jambangan,6285297138580,48,Totok Wajah,2026-04-29,11:00,True,2026-04
+110,Naura Susanto,Krembangan,6281264526525,3,,2026-04-29,11:00,True,2026-04
+111,Rani Mahendra,Gedangan,6281315594585,35,Akupunktur Wajah - Basic Treatment,2026-04-30,10:30,True,2026-04
+112,Bagas Hartono,Tambaksari,6288168892409,50,Akupunktur Badan - Keluhan Kompleks,2026-05-01,12:00,True,2026-05
+113,Dimas Mahendra,Sambikerep,6287785259475,37,Facial 60 Menit,2026-05-03,12:00,True,2026-05
+114,Yanti Hartono,Sukomanunggal,6281225533332,46,Akupunktur Wajah - Essential Rejuvenation,2026-05-05,10:30,True,2026-05
+115,Gita Hartono,,6287889133592,33,Akupunktur Wajah - Essential Rejuvenation,2026-05-05,12:30,True,2026-05
+116,Putra Setiawan,Sambikerep,6285246818651,55,Akupunktur Badan - Keluhan Sedang,2026-05-06,15:30,True,2026-05
+117,Bella Kurniawan,Karangpilang,,37,Totok Wajah,2026-05-06,09:30,True,2026-05
+118,Dimas Susanto,Darmo,6288130229407,27,Akupunktur Badan - Keluhan Ringan,2026-05-07,13:00,True,2026-05
+119,Nanda Budiman,Darmo,6285727203046,48,Bekam Basah,2026-05-08,15:00,True,2026-05
+120,Davin Budiman,Wonocolo,6282102609773,5,Pijat Bayi dan Anak,2026-05-08,09:00,True,2026-05
+121,Ayu Santoso,Driyorejo,6281351858143,43,Akupunktur Badan - Keluhan Ringan,2026-05-09,11:00,True,2026-05
+122,Citra Utami,Tambaksari,6288172207611,52,Bekam Kering,2026-05-09,13:00,True,2026-05
+123,Aurel Wijaya,Mulyorejo,6285273019129,5,Pijat Bayi dan Anak,2026-05-10,16:30,True,2026-05
+124,Bambang Wibowo,Asemrowo,6287834782033,58,Laserpunktur,2026-05-11,15:00,True,2026-05
+125,Tika Sulistyo,Jambangan,6287740796841,47,Akupunktur Wajah - Advanced Lifting,2026-05-13,09:30,True,2026-05
+126,Tono Mahendra,Sukolilo,6281270274088,39,Akupunktur Wajah - Essential Rejuvenation,2026-05-13,12:30,True,2026-05
+127,Salsa Budiman,Kenjeran,6288107569610,51,Akupunktur Wajah - Advanced Lifting,2026-05-13,12:30,True,2026-05
+128,Raka Setiawan,Bubutan,6287819117029,5,Pijat Bayi dan Anak,2026-05-13,09:30,True,2026-05
+129,Naufal Kurniawan,Sukomanunggal,6287790528782,0,Pijat Bayi dan Anak,2026-05-13,09:00,True,2026-05
+130,Bambang Wibowo,Asemrowo,6287834782033,,Akupunktur Badan - Keluhan Kompleks,2026-05-14,13:00,True,2026-05
+131,Lina Utami,Sawahan,6281340000801,29,Akupunktur Wajah - Basic Treatment,2026-05-14,11:00,True,2026-05
+132,Zahra Firmansyah,Sambikerep,6287885005089,22,,2026-05-15,16:30,True,2026-05
+133,Anisa Anggraini,Wiyung,6282103780570,19,Akupunktur Wajah - Basic Treatment,2026-05-15,09:30,True,2026-05
+134,Dewi Firmansyah,Rungkut,6285244041239,41,Laserpunktur,2026-05-16,11:00,True,2026-05
+135,Irfan Prasetyo,Wiyung,6281356083283,41,Pijat Dewasa,2026-05-16,09:30,True,2026-05
+136,Ayu Santoso,Driyorejo,6281351858143,43,Akupunktur Badan - Keluhan Ringan,2026-05-17,10:00,True,2026-05
+137,Rangga Kusuma,Lakarsantri,,52,Akupunktur Badan - Keluhan Kompleks,2026-05-17,10:00,True,2026-05
+138,Maya Prasetyo,Kenjeran,6288171789322,41,Akupunktur Wajah - Ultimate Full Face,2026-05-18,,True,2026-05
+139,Sari Wulandari,Genteng,6287822154346,26,Akupunktur Slimming - Lengan,2026-05-18,11:30,True,2026-05
+140,Bima Maulana,Dukuh Pakis,6281380213694,7,Pijat Bayi dan Anak,2026-05-18,,True,2026-05
+141,Bima Maulana,Dukuh Pakis,6281380213694,7,Pijat Bayi dan Anak,2026-05-18,15:00,True,2026-05
+142,Dewi Kusuma,Wonokromo,6287817802597,68,Akupunktur Badan - Keluhan Kompleks,2026-05-18,11:30,True,2026-05
+143,Bella Halim,Kenjeran,6287850925788,39,Akupunktur Slimming - Paha,2026-05-18,12:30,True,2026-05
+144,Dimas Mahendra,Sambikerep,6287785259475,37,Akupunktur Wajah - Ultimate Full Face,2026-05-19,16:30,True,2026-05
+145,Heri Firmansyah,Driyorejo,6282178209012,37,Laserpunktur,2026-05-20,15:30,True,2026-05
+146,Kartika Santoso,Genteng,6285247503959,44,Akupunktur Wajah - Advanced Lifting,2026-05-20,10:00,True,2026-05
+147,Mira Susanto,Gayungan,6281278741553,52,Laserpunktur,2026-05-20,12:30,True,2026-05
+148,Lina Mahendra,Wonocolo,6281347821639,40,Akupunktur Wajah - Basic Treatment,2026-05-21,11:00,True,2026-05
+149,Adit Firmansyah,Wonokromo,6282152418752,44,Akupunktur Badan - Keluhan Ringan,2026-05-21,11:00,True,2026-05
+150,Citra Gunawan,Karangpilang,6281341779203,36,Akupunktur Badan - Keluhan Sedang,2026-05-21,16:30,True,2026-05
+151,Indah Puspitasari,Waru,6287740263252,65,Akupunktur Badan - Keluhan Sedang,2026-05-22,13:00,True,2026-05
+152,Dewi Kusuma,Wonokromo,6287817802597,68,Akupunktur Badan - Keluhan Kompleks,2026-05-23,11:30,True,2026-05
+153,Maya Prasetyo,Gubeng,6288198696836,50,Akupunktur Badan - Keluhan Sedang,2026-05-23,,True,2026-05
+154,Wulan Gunawan,Asemrowo,6287853808699,19,Totok Wajah,2026-05-25,10:00,True,2026-05
+155,Nurul Suryani,Sukolilo,6285291558602,30,Akupunktur Wajah - Basic Treatment,2026-05-25,14:00,True,2026-05
+156,Ratna Hartono,Gubeng,6287815985747,38,Akupunktur Slimming - Lengan,2026-05-25,11:00,True,2026-05
+157,Raka Setiawan,Bubutan,6287819117029,5,Pijat Bayi dan Anak,2026-05-26,10:00,True,2026-05
+158,Heri Firmansyah,Driyorejo,6282178209012,37,Laserpunktur,2026-05-26,16:00,True,2026-05
+159,Rina Prasetyo,Gubeng,6288112107790,25,Akupunktur Slimming - Perut,2026-05-26,11:00,True,2026-05
+160,Eko Siregar,Tenggilis Mejoyo,6285716840259,35,Akupunktur Slimming - Paha,2026-05-27,11:00,True,2026-05
+161,Gilang Saputra,Tandes,6285734891012,43,Bekam Basah,2026-05-27,16:00,True,2026-05
+162,Rahma Setiawan,Jambangan,6281397559746,47,Totok Wajah,2026-05-27,11:00,True,2026-05
+163,Mira Gunawan,Gayungan,6287781076675,26,Akupunktur Slimming - Perut,2026-05-28,11:30,True,2026-05
+164,Aurel Wijaya,Mulyorejo,6285273019129,5,Pijat Bayi dan Anak,2026-05-29,09:30,True,2026-05
+165,Rangga Kusuma,Lakarsantri,6285291544088,52,Akupunktur Badan - Keluhan Kompleks,2026-05-30,13:30,True,2026-05
+166,Bambang Siregar,Darmo,6282281773559,43,Laserpunktur,2026-05-30,12:30,True,2026-05
+167,Agus Gunawan,Wonocolo,6288164512224,49,Pijat Dewasa,2026-05-31,16:30,True,2026-05
+168,Mira Gunawan,,6287781076675,26,Akupunktur Slimming - Perut,2026-06-02,10:30,True,2026-06
+169,Indah Puspitasari,Waru,6287740263252,65,Akupunktur Badan - Keluhan Sedang,,09:00,True,
+170,Bella Halim,Kenjeran,6287850925788,39,Akupunktur Slimming - Paha,2026-06-04,16:00,True,2026-06
+171,Eko Gunawan,Gubeng,6288164081850,28,Akupunktur Wajah - Essential Rejuvenation,2026-06-04,10:00,True,2026-06
+172,Siti Santoso,,6287731988356,35,Facial 30 Menit,2026-06-05,13:00,True,2026-06
+173,Dewi Kusuma,Wonokromo,6287817802597,68,Akupunktur Badan - Keluhan Kompleks,2026-06-06,11:30,True,2026-06
+174,Citra Gunawan,Karangpilang,6281341779203,36,Akupunktur Badan - Keluhan Sedang,2026-06-06,12:30,True,2026-06
+175,Bella Halim,Kenjeran,,39,,2026-06-06,15:30,True,2026-06
+176,Nina Setiawan,Gubeng,6285281713598,32,Facial 60 Menit,2026-06-06,09:00,True,2026-06
+177,Vina Wibowo,Jambangan,6282197527048,48,Totok Wajah,2026-06-06,15:30,True,2026-06
+178,Aditya Santoso,Dukuh Pakis,6281285583632,10,Pijat Bayi dan Anak,2026-06-07,09:30,True,2026-06
+179,Zidane Wibowo,Sambikerep,6285784854311,8,Pijat Bayi dan Anak,2026-06-07,11:00,True,2026-06
+180,Dian Siregar,Wiyung,6282231345831,25,,2026-06-07,07:00,True,2026-06
+181,Ayu Halim,Kenjeran,6281217269615,27,Totok Wajah,2026-06-08,10:00,True,2026-06
+182,Winda Wibowo,Wonokromo,6281269056182,39,Akupunktur Slimming - Perut,2026-06-08,11:00,True,2026-06
+183,Mira Gunawan,,,26,Akupunktur Slimming - Perut,2026-06-09,12:00,True,2026-06
+184,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Perut,2026-06-09,15:30,True,2026-06
+185,Maya Prasetyo,Kenjeran,6288171789322,41,Akupunktur Wajah - Ultimate Full Face,2026-06-10,10:00,True,2026-06
+186,Citra Gunawan,Karangpilang,6281341779203,36,Akupunktur Badan - Keluhan Sedang,2026-06-11,13:30,True,2026-06
+187,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Perut,2026-06-11,12:00,True,2026-06
+188,Kartika Saputra,Wonocolo,6285751588014,35,Akupunktur Wajah - Advanced Lifting,2026-06-11,09:30,True,2026-06
+189,Bella Halim,Kenjeran,6287850925788,39,Akupunktur Slimming - Paha,2026-06-12,12:30,True,2026-06
+190,Novi Rahmawati,Waru,6282264971991,35,Facial 30 Menit,2026-06-12,09:00,True,2026-06
+191,Mira Susanto,Gayungan,,52,Akupunktur Badan - Keluhan Ringan,2026-06-13,,True,2026-06
+192,Putra Purnomo,Rungkut,6282199382580,43,Pijat Dewasa,2026-06-13,11:00,True,2026-06
+193,Teguh Maulana,Kebomas,6285765583883,58,Bekam Basah,2026-06-13,09:00,True,2026-06
+194,Danu Saputra,Gedangan,6281316382168,32,Massage Full Body + Totok Wajah,,11:00,True,
+195,Yoga Maulana,Gayungan,6282206304630,38,Pijat Dewasa,2026-06-15,10:30,True,2026-06
+196,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Full Body (Complete),2026-06-16,09:30,True,2026-06
+197,Eko Gunawan,Gubeng,6288164081850,28,Facial 30 Menit,2026-06-18,11:00,True,2026-06
+198,Aditya Santoso,Dukuh Pakis,6281285583632,10,Pijat Bayi dan Anak,2026-06-19,15:00,True,2026-06
+199,Dian Siregar,Wiyung,6282231345831,25,Akupunktur Badan - Keluhan Ringan,2026-06-20,15:00,True,2026-06
+200,Teguh Maulana,Kebomas,6285765583883,58,Bekam Basah,,13:30,True,
+201,Gilang Saputra,Tandes,6285734891012,43,Bekam Basah,,16:30,True,
+202,Teguh Maulana,Kebomas,6285765583883,58,Bekam Basah,2026-06-22,11:00,True,2026-06
+203,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Full Body (Complete),2026-06-23,14:00,True,2026-06
+204,Fitri Setiawan,Bubutan,6281299867916,29,Akupunktur Slimming - Paha,2026-06-23,14:30,True,2026-06
+205,Hendra Firmansyah,Wonocolo,6287725162673,39,Laserpunktur,2026-06-23,,True,2026-06
+206,Imam Santoso,Gayungan,6288189401951,59,Akupunktur Badan - Keluhan Sedang,2026-06-24,14:30,True,2026-06
+207,Nina Setiawan,Gubeng,6285281713598,32,Facial 60 Menit,2026-06-25,10:00,True,2026-06
+208,Teguh Maulana,Kebomas,6285765583883,58,Bekam Basah,2026-06-25,12:00,True,2026-06
+209,Andi Hartono,Taman,6287803917800,44,Bekam Kering,2026-06-25,12:00,True,2026-06
+210,Adit Firmansyah,Sawahan,6281316325243,36,Akupunktur Badan - Keluhan Ringan,2026-06-25,12:00,True,2026-06
+211,Putra Handoko,Mulyorejo,6288132824363,19,Facial 30 Menit,2026-06-25,10:00,True,2026-06
+212,Bella Amalia,Darmo,6285752086974,46,Akupunktur Badan - Keluhan Sedang,2026-06-25,12:30,True,2026-06
+213,Agus Gunawan,Wonocolo,6288164512224,,Pijat Dewasa,2026-06-26,12:00,True,2026-06
+214,Irfan Purnomo,Jambangan,6285208230758,32,Akupunktur Badan - Keluhan Sedang,2026-06-28,15:00,True,2026-06
+215,Dewi Siregar,Sawahan,6281307923978,39,Facial 60 Menit,2026-06-28,12:00,True,2026-06
+216,Wulan Gunawan,Asemrowo,6287853808699,19,Totok Wajah,2026-06-29,16:30,True,2026-06
+217,Salsa Gunawan,Gayungan,6281329557550,36,Akupunktur Wajah - Essential Rejuvenation,2026-06-29,11:00,True,2026-06
+218,Putra Hidayat,Rungkut,6281293820421,42,Bekam Basah,2026-06-30,11:00,True,2026-06
+219,Intan Saputra,Tandes,,39,Akupunktur Slimming - Perut,2026-06-30,11:00,True,2026-06
+220,Irfan Purnomo,Jambangan,,32,Akupunktur Badan - Keluhan Sedang,2026-07-01,13:00,True,2026-07
+221,Alvaro Susanto,Rungkut,6288184523286,6,Pijat Bayi dan Anak,2026-07-01,12:30,True,2026-07
+222,Budi Siregar,Tenggilis Mejoyo,6288127528195,56,Massage Full Body,2026-07-01,13:30,True,2026-07
+223,Putra Handoko,Rungkut,6281249693840,38,Akupunktur Badan - Keluhan Ringan,,13:30,True,
+224,Adit Firmansyah,Sawahan,6281316325243,,Akupunktur Badan - Keluhan Ringan,2026-07-02,09:00,True,2026-07
+225,Bella Wibowo,Kebomas,6281236087186,30,Akupunktur Slimming - Perut,2026-07-02,16:00,True,2026-07
+226,Eko Halim,Darmo,6282101235213,46,Akupunktur Wajah - Advanced Lifting,2026-07-02,13:30,True,2026-07
+227,Anisa Purnomo,Kenjeran,6281222123850,42,Pijat Dewasa,2026-07-03,09:30,True,2026-07
+228,Putri Prasetyo,Rungkut,6285719616733,28,Totok Wajah,2026-07-03,10:00,True,2026-07
+229,Hendra Firmansyah,Wonocolo,6287725162673,39,Laserpunktur,2026-07-05,09:30,True,2026-07
+230,Naura Wibowo,Sukomanunggal,6281245232623,2,Pijat Bayi dan Anak,2026-07-05,09:00,True,2026-07
+231,Kartika Prasetyo,Jambangan,6281363581229,48,Akupunktur Badan - Keluhan Ringan,2026-07-06,12:00,True,2026-07
+232,Kartika Prasetyo,Jambangan,6281363581229,48,Akupunktur Badan - Keluhan Ringan,2026-07-06,12:30,True,2026-07
+233,Aditya Santoso,Dukuh Pakis,6281285583632,10,Pijat Bayi dan Anak,2026-07-07,09:00,True,2026-07
+234,Bella Wibowo,Kebomas,6281236087186,30,Akupunktur Slimming - Perut,2026-07-07,09:30,True,2026-07
+235,Hendra Firmansyah,Wonocolo,6287725162673,39,Laserpunktur,2026-07-08,12:00,True,2026-07
+236,Kartika Saputra,Wonocolo,6285751588014,35,Akupunktur Wajah - Advanced Lifting,2026-07-09,14:30,True,2026-07
+237,Rahma Setiawan,Jambangan,6281397559746,,Totok Wajah,2026-07-10,10:00,True,2026-07
+238,Rahma Kusuma,Jambangan,6282225776938,19,Akupunktur Wajah - Ultimate Full Face,2026-07-10,11:30,True,2026-07
+239,Kartika Setiawan,,6285766925898,25,Akupunktur Slimming - Perut,2026-07-11,11:00,True,2026-07
+240,Rafa Pratama,Wonokromo,6285762863291,10,Pijat Bayi dan Anak,2026-07-12,11:00,True,2026-07
+241,Siti Permata,Kenjeran,6281227732363,34,Facial 60 Menit,2026-07-12,16:30,True,2026-07
+242,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Full Body (Complete),2026-07-14,10:30,True,2026-07
+243,Putra Handoko,Rungkut,6281249693840,38,Akupunktur Badan - Keluhan Ringan,2026-07-14,11:30,True,2026-07
+244,Nina Halim,Sukolilo,6287790497001,42,Akupunktur Badan - Keluhan Sedang,2026-07-14,13:00,True,2026-07
+245,Hendra Firmansyah,Wonocolo,6287725162673,39,Laserpunktur,2026-07-15,14:30,True,2026-07
+246,Winda Purnomo,Darmo,6281214204144,55,Akupunktur Wajah - Advanced Lifting,2026-07-15,11:30,True,2026-07
+247,Slamet Firmansyah,Krembangan,6287700630142,47,Akupunktur Badan - Keluhan Sedang,2026-07-15,10:00,True,2026-07
+248,Maya Firmansyah,Genteng,6285269185248,36,Akupunktur Wajah - Ultimate Full Face,2026-07-17,13:30,True,2026-07
+249,Fitri Siregar,Kenjeran,6285734944830,52,Akupunktur Badan - Keluhan Kompleks,2026-07-17,,True,2026-07
+250,Nina Setiawan,Gubeng,6285281713598,32,,2026-07-18,10:30,True,2026-07
+251,Nurul Gunawan,Mulyorejo,6287876666404,31,Akupunktur Wajah - Basic Treatment,2026-07-18,15:00,True,2026-07
+252,Wulan Hidayat,Sambikerep,6281339633826,43,Facial 60 Menit,2026-07-18,16:00,True,2026-07
+253,Ayu Saputra,Asemrowo,6285773081376,36,Facial 30 Menit,2026-07-19,10:30,True,2026-07
+254,Eko Pratama,Tenggilis Mejoyo,6282219026046,28,Akupunktur Wajah - Advanced Lifting,2026-07-20,14:30,True,2026-07
+255,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Full Body (Complete),2026-07-21,14:00,True,2026-07
+256,Tono Sulistyo,Genteng,6282261026968,47,Akupunktur Badan - Keluhan Sedang,2026-07-21,15:00,True,2026-07
+257,Mira Handoko,Taman,6282207126187,33,Facial 30 Menit,2026-07-22,11:30,True,2026-07
+258,Rudi Gunawan,Wiyung,6281276404263,48,Akupunktur Wajah - Advanced Lifting,2026-07-22,13:30,True,2026-07
+259,Novi Permata,Kenjeran,6282144819877,42,Akupunktur Slimming - Perut,2026-07-22,10:30,True,2026-07
+260,Dewi Siregar,Sawahan,6281307923978,39,Facial 60 Menit,2026-07-23,13:30,True,2026-07
+261,Fitri Siregar,Kenjeran,6285734944830,52,Akupunktur Badan - Keluhan Kompleks,2026-07-24,10:30,True,2026-07
+262,Putri Rahmawati,Dukuh Pakis,6282265220910,36,Akupunktur Wajah - Essential Rejuvenation,2026-07-24,15:00,True,2026-07
+263,Citra Gunawan,Menganti,6281205637910,,Akupunktur Badan - Keluhan Sedang,2026-07-25,15:00,True,2026-07
+264,Nanda Maulana,Taman,6282199968861,49,Laserpunktur,2026-07-25,15:30,True,2026-07
+265,Wulan Gunawan,Asemrowo,6287853808699,19,Totok Wajah,2026-07-26,10:30,True,2026-07
+266,Aisyah Purnomo,Wonokromo,6287715953832,2,Pijat Bayi dan Anak,2026-07-26,10:30,True,2026-07
+267,Yanti Kurniawan,Tandes,6281315181303,30,Akupunktur Wajah - Essential Rejuvenation,,10:00,True,
+268,Winda Purnomo,Darmo,6281214204144,55,Akupunktur Wajah - Advanced Lifting,2026-07-28,10:30,True,2026-07
+269,Mira Wijaya,Darmo,6282167006677,57,Akupunktur Badan - Keluhan Ringan,2026-07-28,11:00,True,2026-07
+270,Siti Permata,Kenjeran,6281227732363,34,Facial 60 Menit,2026-07-29,16:30,True,2026-07
+271,Slamet Firmansyah,Krembangan,6287700630142,47,Akupunktur Badan - Keluhan Sedang,2026-07-29,12:00,True,2026-07
+272,Citra Gunawan,Menganti,6281205637910,38,Akupunktur Badan - Keluhan Sedang,2026-07-29,20:00,True,2026-07
+273,Nurul Pratama,Tambaksari,6285241190076,28,Akupunktur Wajah - Basic Treatment,,10:30,True,
+274,Wulan Budiman,Tandes,6288195462773,36,Akupunktur Slimming - Perut,2026-07-31,13:00,True,2026-07
+275,Rahma Rahmawati,Gedangan,6287847304946,40,Totok Wajah,2026-07-31,10:30,True,2026-07
+276,Nina Hidayat,Gayungan,6285747978296,38,Akupunktur Slimming - Full Body (Complete),2026-08-01,11:30,True,2026-08
+277,Intan Halim,,6281341767005,36,Pijat Dewasa,,10:00,True,
+278,Ayu Saputra,Asemrowo,6285773081376,36,Facial 30 Menit,2026-08-02,15:00,True,2026-08
+279,Nurul Gunawan,Mulyorejo,6287876666404,31,Akupunktur Wajah - Basic Treatment,2026-08-02,16:00,True,2026-08
+280,Wulan Budiman,Tandes,6288195462773,36,Akupunktur Slimming - Perut,2026-08-02,15:30,True,2026-08
+281,Rafa Wibowo,Darmo,6287897018808,2,Pijat Bayi dan Anak,2026-08-02,09:30,True,2026-08
+282,Slamet Kurniawan,Wonokromo,6287832169847,56,Akupunktur Badan - Keluhan Sedang,2026-08-02,,True,2026-08
+283,Imam Nugroho,,6285794455490,58,Akupunktur Badan - Keluhan Sedang,2026-08-03,13:00,True,2026-08
+284,Sinta Wijaya,Driyorejo,6281350743859,36,Akupunktur Slimming - Lengan,2026-08-03,11:00,True,2026-08
+285,Salsa Gunawan,Gayungan,6281329557550,36,Akupunktur Wajah - Essential Rejuvenation,2026-08-05,11:30,True,2026-08
+286,Anisa Purnomo,Kenjeran,6281222123850,42,Pijat Dewasa,2026-08-05,13:00,True,2026-08
+287,Rahma Wibowo,Sambikerep,6287838520629,36,Akupunktur Wajah - Basic Treatment,2026-08-05,09:30,True,2026-08
+288,Yusuf Gunawan,Gayungan,6287790355668,34,Akupunktur Slimming - Full Body (Complete),2026-08-05,15:30,True,2026-08
+289,Rizky Maulana,Gedangan,6281326358139,58,Akupunktur Badan - Keluhan Sedang,2026-08-05,10:30,True,2026-08
+290,Eko Halim,Darmo,6282101235213,46,Akupunktur Wajah - Advanced Lifting,2026-08-06,15:00,True,2026-08
+291,Novi Puspitasari,Dukuh Pakis,6281336399138,22,Akupunktur Wajah - Essential Rejuvenation,2026-08-06,,True,2026-08
+292,Lukman Santoso,Asemrowo,6287841896176,53,Pijat Dewasa,2026-08-06,14:30,True,2026-08
+293,Yusuf Gunawan,Gayungan,6287790355668,34,Akupunktur Slimming - Full Body (Complete),2026-08-06,16:00,True,2026-08
+294,Nurul Gunawan,Mulyorejo,6287876666404,31,Akupunktur Wajah - Basic Treatment,2026-08-07,13:00,True,2026-08
+295,Dimas Wibowo,Dukuh Pakis,6282139765021,52,Akupunktur Badan - Keluhan Sedang,2026-08-07,07:00,True,2026-08
+296,Aditya Santoso,Dukuh Pakis,6281285583632,10,Pijat Bayi dan Anak,2026-08-08,09:30,True,2026-08
+297,Slamet Kurniawan,Wonokromo,6287832169847,56,Laserpunktur,2026-08-08,12:30,True,2026-08
+298,Anisa Budiman,Lakarsantri,6288138821438,47,Akupunktur Wajah - Ultimate Full Face,,10:30,True,
+299,Dewi Anggraini,Sukomanunggal,6288193067604,36,Akupunktur Badan - Keluhan Sedang,2026-08-10,10:30,True,2026-08
+300,Davin Sulistyo,Wonocolo,6281222601929,5,Pijat Bayi dan Anak,2026-08-10,10:00,True,2026-08
+301,Rafa Wibowo,Darmo,6287897018808,2,Pijat Bayi dan Anak,2026-08-11,14:00,True,2026-08
+302,Slamet Kurniawan,Wonokromo,6287832169847,56,Laserpunktur,2026-08-12,10:30,True,2026-08
+303,Maya Firmansyah,Genteng,6285269185248,36,Akupunktur Wajah - Ultimate Full Face,2026-08-13,11:00,True,2026-08
+304,Rizky Maulana,Gedangan,,58,Akupunktur Badan - Keluhan Sedang,2026-08-13,13:00,True,2026-08
+305,Ayu Amalia,Bubutan,,24,Akupunktur Wajah - Essential Rejuvenation,2026-08-13,10:30,True,2026-08
+306,Rizky Maulana,Gedangan,6281326358139,58,Akupunktur Badan - Keluhan Sedang,2026-08-14,12:30,True,2026-08
+307,Tari Anggraini,Krembangan,6287840196959,52,Akupunktur Badan - Keluhan Sedang,2026-08-14,10:30,True,2026-08
+308,Wulan Budiman,Tandes,6288195462773,36,Akupunktur Slimming - Perut,2026-08-15,11:30,True,2026-08
+309,Fitri Prasetyo,Jambangan,6285278051654,31,Akupunktur Wajah - Basic Treatment,2026-08-15,15:30,True,2026-08
+310,Winda Rahmawati,Taman,6282285113882,31,Akupunktur Wajah - Ultimate Full Face,2026-08-17,10:30,True,2026-08
+311,Dimas Wibowo,Dukuh Pakis,6282139765021,52,Akupunktur Badan - Keluhan Sedang,2026-08-18,09:30,True,2026-08
+312,Rina Nugroho,Mulyorejo,6288108869136,53,Laserpunktur,2026-08-18,12:30,True,2026-08
+313,Yusuf Gunawan,Gayungan,6287790355668,34,Akupunktur Slimming - Full Body (Complete),2026-08-19,09:30,True,2026-08
+314,Rina Nugroho,Mulyorejo,6288108869136,53,Laserpunktur,2026-08-19,15:30,True,2026-08
+315,Eko Kusuma,Mulyorejo,6282170072260,26,Totok Wajah,2026-08-19,13:30,True,2026-08
+316,Putri Anggraini,Mulyorejo,6282117170897,42,Akupunktur Wajah - Basic Treatment,2026-08-19,10:00,True,2026-08
+317,Rahma Wibowo,Sambikerep,6287838520629,36,Akupunktur Wajah - Essential Rejuvenation,2026-08-20,12:00,True,2026-08
+318,Bima Santoso,Sawahan,6287881341072,4,Pijat Bayi dan Anak,2026-08-20,11:00,True,2026-08
+319,Wulan Nugroho,Sambikerep,6282141692683,,Akupunktur Badan - Keluhan Sedang,2026-08-20,12:30,True,2026-08
+320,Wulan Budiman,Tandes,6288195462773,36,Akupunktur Slimming - Perut,2026-08-22,10:00,True,2026-08
+321,Dewi Anggraini,Sukomanunggal,6288193067604,36,Akupunktur Badan - Keluhan Sedang,2026-08-22,16:30,True,2026-08
+322,Wulan Nugroho,Sambikerep,6282141692683,40,Akupunktur Badan - Keluhan Ringan,2026-08-22,12:30,True,2026-08
+323,Irfan Firmansyah,Gayungan,6282203141652,55,Bekam Kering,2026-08-22,10:00,True,2026-08
+324,Vina Permata,Sukomanunggal,6282140711450,35,Akupunktur Wajah - Essential Rejuvenation,2026-08-23,15:00,True,2026-08
+325,Putri Setiawan,Kenjeran,6287798667106,64,Laserpunktur,2026-08-23,13:00,True,2026-08
+326,Budi Prasetyo,,6288145162662,57,Pijat Dewasa,2026-08-24,16:00,True,2026-08
+327,Zahra Hartono,Krembangan,6282238109252,65,Laserpunktur,2026-08-24,10:00,True,2026-08
+328,Rahma Kusuma,Jambangan,6282225776938,19,Akupunktur Wajah - Ultimate Full Face,2026-08-25,09:30,True,2026-08
+329,Tari Anggraini,Krembangan,6287840196959,52,Akupunktur Badan - Keluhan Sedang,2026-08-25,14:30,True,2026-08
+330,Gita Anggraini,Sambikerep,6287755138711,52,Pijat Dewasa,2026-08-25,16:30,True,2026-08
+331,Anisa Budiman,Lakarsantri,6288138821438,47,Akupunktur Wajah - Ultimate Full Face,2026-08-26,15:30,True,2026-08
+332,Dimas Wibowo,Dukuh Pakis,6282139765021,52,Akupunktur Badan - Keluhan Sedang,2026-08-27,16:30,True,2026-08
+333,Rina Nugroho,Mulyorejo,6288108869136,53,Laserpunktur,2026-08-27,16:00,True,2026-08
+334,Gita Pratama,Waru,6287836652396,37,Akupunktur Slimming - Full Body (Complete),2026-08-28,15:30,True,2026-08
+335,Rudi Setiawan,Darmo,6288162089832,24,Akupunktur Badan - Keluhan Ringan,2026-08-28,13:30,True,2026-08
+336,Lukman Firmansyah,Genteng,6287725957925,36,Akupunktur Badan - Keluhan Sedang,2026-08-29,10:00,True,2026-08
+337,Bima Santoso,Sawahan,6287881341072,4,Pijat Bayi dan Anak,2026-08-30,10:00,True,2026-08
+338,Dimas Prasetyo,Sawahan,6285250424483,66,Laserpunktur,2026-08-30,10:30,True,2026-08
+339,Kartika Firmansyah,Kebomas,6282298337769,48,Akupunktur Slimming - Paha,2026-08-30,13:00,True,2026-08
+340,Alya Setiawan,,6285207895215,3,Pijat Bayi dan Anak,2026-08-30,09:00,True,2026-08
+341,Lukman Firmansyah,Genteng,6287725957925,36,Akupunktur Badan - Keluhan Sedang,2026-08-31,15:00,True,2026-08
+342,Rina Handoko,Sambikerep,6282175550103,24,Akupunktur Wajah - Basic Treatment,2026-08-31,15:00,True,2026-08
+343,Yusuf Susanto,Sukomanunggal,6288109497688,50,Akupunktur Wajah - Advanced Lifting,2026-08-31,09:30,True,2026-08
+344,Tari Anggraini,Krembangan,6287840196959,52,Akupunktur Badan - Keluhan Sedang,2026-09-01,16:30,True,2026-09
+345,Wulan Nugroho,Sambikerep,,40,Akupunktur Badan - Keluhan Ringan,2026-09-01,09:00,True,2026-09
+346,Sari Mahendra,Asemrowo,6281384619995,53,Akupunktur Badan - Keluhan Ringan,2026-09-01,10:00,True,2026-09
+347,Tari Utami,Kenjeran,6281377841207,33,Akupunktur Badan - Keluhan Sedang,2026-09-01,12:30,True,2026-09
+348,Maya Firmansyah,Genteng,6285269185248,36,Akupunktur Wajah - Ultimate Full Face,2026-09-02,12:30,True,2026-09
+349,Raka Hidayat,Jambangan,6282138023431,2,Pijat Bayi dan Anak,2026-09-02,13:00,True,2026-09
+350,Kartika Firmansyah,Kebomas,6282298337769,48,Akupunktur Slimming - Paha,,10:30,True,
+351,Faisal Purnomo,Tenggilis Mejoyo,6288186382387,19,Facial 60 Menit,2026-09-03,10:00,True,2026-09
+352,Bella Hidayat,Sawahan,6288188423185,23,Akupunktur Slimming - Perut,2026-09-03,15:30,True,2026-09
+353,Dian Wijaya,Darmo,6281316917274,53,Akupunktur Wajah - Basic Treatment,2026-09-04,09:30,True,2026-09
+354,Putri Amalia,Gedangan,6288199509774,28,Totok Wajah,2026-09-04,14:30,True,2026-09
+355,Novi Setiawan,Jambangan,6287846132620,40,Akupunktur Slimming - Full Body (Complete),2026-09-04,13:30,True,2026-09
+356,Yusuf Gunawan,Gayungan,6287790355668,34,Akupunktur Slimming - Full Body (Complete),2026-09-05,16:30,True,2026-09
+357,Yusuf Gunawan,Gayungan,6287790355668,34,Akupunktur Slimming - Full Body (Complete),2026-09-05,12:30,True,2026-09
+358,Dimas Wibowo,Dukuh Pakis,6282139765021,52,Akupunktur Badan - Keluhan Sedang,2026-09-05,13:00,True,2026-09
+359,Gita Anggraini,Sambikerep,6287755138711,,Pijat Dewasa,2026-09-05,10:30,True,2026-09
+360,Rina Nugroho,Mulyorejo,6288108869136,53,Laserpunktur,2026-09-06,16:30,True,2026-09
+361,Kartika Siregar,Darmo,6285227569915,26,Akupunktur Slimming - Lengan,2026-09-06,14:00,True,2026-09
+362,Rani Hartono,Tenggilis Mejoyo,6282205038022,22,Pijat Dewasa,2026-09-06,13:00,True,2026-09
+363,Rahma Wibowo,Sambikerep,6287838520629,36,Akupunktur Wajah - Essential Rejuvenation,2026-09-07,,True,2026-09
+364,Fajar Sulistyo,Kenjeran,6287804800760,52,Akupunktur Badan - Keluhan Sedang,2026-09-07,09:00,True,2026-09
+365,Fajar Sulistyo,,6287804800760,,Akupunktur Badan - Keluhan Sedang,2026-09-08,12:00,True,2026-09
+366,Fajar Sulistyo,Kenjeran,6287804800760,52,Akupunktur Badan - Keluhan Sedang,2026-09-08,10:30,True,2026-09
+367,Tono Gunawan,Tandes,6282203899466,34,Akupunktur Slimming - Lengan,2026-09-08,11:00,True,2026-09
+368,Dewi Wulandari,Menganti,6281217333285,33,Akupunktur Slimming - Paha,2026-09-09,11:00,True,2026-09
+369,Alya Prasetyo,Wiyung,6287859412644,4,Pijat Bayi dan Anak,2026-09-10,11:00,True,2026-09
+370,Zahra Firmansyah,Jambangan,6281262101972,22,Akupunktur Wajah - Advanced Lifting,2026-09-10,,True,2026-09
+371,Eko Kusuma,Mulyorejo,6282170072260,26,Totok Wajah,2026-09-11,11:00,True,2026-09
+372,Putri Anggraini,Mulyorejo,6282117170897,42,Akupunktur Wajah - Basic Treatment,2026-09-11,13:00,True,2026-09
+373,Fitri Prasetyo,Jambangan,6285278051654,31,Akupunktur Wajah - Basic Treatment,2026-09-12,15:30,True,2026-09
+374,Tari Anggraini,Krembangan,6287840196959,52,Akupunktur Badan - Keluhan Sedang,2026-09-12,15:00,True,2026-09
+375,Novi Nugroho,Darmo,6281285682247,26,Akupunktur Wajah - Basic Treatment,2026-09-12,10:00,True,2026-09
+376,Rani Hartono,Tenggilis Mejoyo,6282205038022,22,Pijat Dewasa,2026-09-13,10:00,True,2026-09
+377,Faisal Nugroho,Sambikerep,6287732744526,47,Facial 60 Menit,2026-09-13,11:30,True,2026-09
+378,Putra Budiman,Wonokromo,6281389591676,40,Akupunktur Wajah - Basic Treatment,2026-09-13,10:00,True,2026-09
+379,Bima Santoso,Sawahan,6287881341072,4,Pijat Bayi dan Anak,2026-09-14,14:00,True,2026-09
+380,Sari Pratama,Gayungan,6281343482940,35,Akupunktur Wajah - Basic Treatment,2026-09-15,15:00,True,2026-09
+381,Yusuf Gunawan,Gayungan,6287790355668,34,Akupunktur Slimming - Full Body (Complete),2026-09-16,13:00,True,2026-09
+382,Dewi Wulandari,Menganti,6281217333285,33,Akupunktur Slimming - Paha,2026-09-16,11:30,True,2026-09
+383,Raka Hidayat,Jambangan,6282138023431,2,Pijat Bayi dan Anak,2026-09-17,12:30,True,2026-09
+384,Eka Hartono,Dukuh Pakis,6281202205418,22,Totok Wajah,2026-09-17,12:00,True,2026-09
+385,Fitri Setiawan,Wonocolo,6287749684145,65,Laserpunktur,2026-09-17,14:00,True,2026-09
+386,Tono Gunawan,Tandes,6282203899466,34,Akupunktur Slimming - Lengan,2026-09-18,12:30,True,2026-09
+387,Heri Susanto,Kenjeran,6288146721106,37,Bekam Basah,2026-09-18,10:30,True,2026-09
+388,Heri Susanto,Kenjeran,6288146721106,37,Bekam Basah,2026-09-18,15:30,True,2026-09
+389,Kartika Wulandari,Sukolilo,6282227276733,40,Laserpunktur,2026-09-18,10:00,True,2026-09
+390,Alya Setiawan,Karangpilang,6285207895215,3,Pijat Bayi dan Anak,2026-09-19,09:30,True,2026-09
+391,Rani Hartono,Tenggilis Mejoyo,6282205038022,22,Pijat Dewasa,2026-09-19,10:00,True,2026-09
+392,Tono Gunawan,Tandes,6282203899466,34,Akupunktur Slimming - Lengan,2026-09-19,12:30,True,2026-09
+393,Dewi Wulandari,Menganti,6281217333285,33,Akupunktur Slimming - Paha,2026-09-19,09:30,True,2026-09
+394,Gita Anggraini,Sambikerep,6287755138711,52,Pijat Dewasa,2026-09-20,,True,2026-09
+395,Dimas Pratama,Sukolilo,6287785725688,46,Akupunktur Badan - Keluhan Ringan,2026-09-20,10:30,True,2026-09
+396,Heri Hartono,Mulyorejo,,35,Pijat Dewasa,2026-09-21,15:30,True,2026-09
+397,Indah Setiawan,Wonokromo,6281308668552,37,Facial 60 Menit,2026-09-22,11:00,True,2026-09
+398,Anisa Budiman,Lakarsantri,6288138821438,,Akupunktur Wajah - Ultimate Full Face,2026-09-23,10:00,True,2026-09
+399,Fitri Prasetyo,Jambangan,6285278051654,31,Akupunktur Wajah - Basic Treatment,2026-09-23,14:30,True,2026-09
+400,Eko Budiman,Darmo,6285722069599,37,Totok Wajah,2026-09-23,11:00,True,2026-09
+401,Dimas Setiawan,Lakarsantri,6285295540588,33,Pijat Dewasa,2026-09-23,09:30,True,2026-09
+402,Anisa Siregar,Asemrowo,6285750398966,49,Laserpunktur,2026-09-23,16:00,True,2026-09
+403,Maya Firmansyah,,6285269185248,36,Akupunktur Wajah - Ultimate Full Face,2026-09-24,13:00,True,2026-09
+404,Tono Gunawan,Tandes,6282203899466,34,Akupunktur Slimming - Perut,2026-09-24,10:30,True,2026-09
+405,Fitri Setiawan,Wonocolo,6287749684145,65,Laserpunktur,2026-09-24,11:00,True,2026-09
+406,Alya Prasetyo,Wiyung,6287859412644,4,Pijat Bayi dan Anak,2026-09-25,13:00,True,2026-09
+407,Heri Susanto,Kenjeran,6288146721106,37,Bekam Basah,2026-09-25,10:00,True,2026-09
+408,Rina Handoko,Sambikerep,6282175550103,24,Akupunktur Wajah - Basic Treatment,2026-09-26,11:30,True,2026-09
+409,Fajar Sulistyo,Kenjeran,6287804800760,,Akupunktur Badan - Keluhan Sedang,2026-09-26,10:00,True,2026-09
+410,Fajar Setiawan,Karangpilang,6288179064526,46,Akupunktur Badan - Keluhan Sedang,2026-09-27,10:30,True,2026-09
+411,Dian Wijaya,Sambikerep,6287810347286,30,Akupunktur Slimming - Full Body (Complete),2026-09-28,15:30,True,2026-09
+412,Putra Budiman,Wonokromo,6281389591676,40,Akupunktur Wajah - Basic Treatment,2026-09-29,10:30,True,2026-09
+413,Eka Santoso,Taman,6281219015728,56,Pijat Dewasa,2026-09-29,10:00,True,2026-09
+414,Winda Budiman,Lakarsantri,6285290449216,44,Akupunktur Wajah - Basic Treatment,2026-09-29,09:30,True,2026-09
+415,Rizky Pratama,Gedangan,6287728184451,37,Bekam Kering,2026-09-29,15:30,True,2026-09
+416,Yusuf Susanto,,6288109497688,50,Akupunktur Wajah - Advanced Lifting,2026-09-30,,True,2026-09
+417,Indah Hidayat,Mulyorejo,6282228460952,26,Akupunktur Wajah - Advanced Lifting,2026-09-30,14:00,True,2026-09
+418,Tika Hidayat,Karangpilang,6287796323978,22,Akupunktur Badan - Keluhan Ringan,2026-09-30,11:30,True,2026-09
+419,Alya Prasetyo,Wiyung,6287859412644,4,Pijat Bayi dan Anak,2026-10-01,10:30,True,2026-10
+420,Faisal Nugroho,Sambikerep,6287732744526,47,Akupunktur Wajah - Basic Treatment,2026-10-01,12:30,True,2026-10
+421,Dian Wijaya,Sambikerep,6287810347286,30,Akupunktur Slimming - Full Body (Complete),2026-10-01,10:30,True,2026-10
+422,Raka Hidayat,Jambangan,6282138023431,2,Pijat Bayi dan Anak,2026-10-02,16:30,True,2026-10
+423,Salsa Gunawan,Asemrowo,6288160187061,28,Facial 60 Menit,2026-10-02,15:00,True,2026-10
+424,Dewi Wulandari,Menganti,6281217333285,33,Akupunktur Slimming - Paha,2026-10-03,10:00,True,2026-10
+425,Tari Wulandari,Sambikerep,6285299148465,25,Akupunktur Slimming - Full Body (Complete),2026-10-04,10:30,True,2026-10
+426,Siti Prasetyo,Driyorejo,6288132499863,49,Akupunktur Wajah - Ultimate Full Face,2026-10-04,,True,2026-10
+427,Dian Wijaya,Darmo,6281316917274,53,Akupunktur Wajah - Basic Treatment,2026-10-05,13:30,True,2026-10
+428,Eka Hartono,Dukuh Pakis,6281202205418,22,Totok Wajah,2026-10-05,10:30,True,2026-10
+429,Dimas Setiawan,Lakarsantri,6285295540588,33,,2026-10-05,11:00,True,2026-10
+430,Intan Anggraini,Mulyorejo,6281208791881,28,Akupunktur Badan - Keluhan Sedang,2026-10-05,10:00,True,2026-10
+431,Khanza Halim,Sambikerep,6282112347812,6,Pijat Bayi dan Anak,2026-10-06,09:00,True,2026-10
+432,Putri Amalia,Gedangan,6288199509774,28,Totok Wajah,2026-10-07,14:00,True,2026-10
+433,Tika Lestari,Rungkut,6285733182586,28,Akupunktur Slimming - Full Body (Complete),2026-10-07,15:30,True,2026-10
+434,Rudi Gunawan,Bubutan,6281207211317,32,Akupunktur Wajah - Advanced Lifting,2026-10-07,16:00,True,2026-10
+435,Faisal Prasetyo,Sukomanunggal,6281285078912,39,Akupunktur Badan - Keluhan Ringan,2026-10-08,10:30,True,2026-10
+436,Zahra Hartono,Rungkut,6281379780593,35,Akupunktur Badan - Keluhan Sedang,2026-10-09,11:00,True,2026-10
+437,Tika Lestari,Rungkut,6285733182586,28,Akupunktur Slimming - Full Body (Complete),2026-10-09,15:00,True,2026-10
+438,Lukman Santoso,Tandes,6287810132767,37,Totok Wajah,2026-10-09,10:00,True,2026-10
+439,Faisal Santoso,Asemrowo,6287772000955,50,Bekam Basah,2026-10-09,12:00,True,2026-10
+440,Zahra Firmansyah,Jambangan,6281262101972,22,Akupunktur Wajah - Advanced Lifting,2026-10-10,11:30,True,2026-10
+441,Dian Wijaya,Sambikerep,6287810347286,30,Akupunktur Slimming - Perut,2026-10-10,13:00,True,2026-10
+442,Faisal Prasetyo,Sukomanunggal,6281285078912,39,Akupunktur Badan - Keluhan Ringan,2026-10-10,16:00,True,2026-10
+443,Joko Kurniawan,Wonocolo,6288179684369,41,Akupunktur Badan - Keluhan Sedang,2026-10-10,09:00,True,2026-10
+444,Yuni Anggraini,Taman,6288144495233,72,Laserpunktur,2026-10-10,14:00,True,2026-10
+445,Zahra Hartono,Rungkut,6281379780593,35,Akupunktur Badan - Keluhan Sedang,2026-10-11,12:00,True,2026-10
+446,Winda Budiman,Gayungan,6282251194769,36,Akupunktur Slimming - Full Body (Complete),2026-10-11,11:30,True,2026-10
+447,Sari Halim,Asemrowo,6288144284088,36,Totok Wajah,2026-10-12,12:00,True,2026-10
+448,Fitri Rahmawati,Jambangan,6285710163585,31,Massage Full Body + Totok Wajah,2026-10-12,11:00,True,2026-10
+449,Winda Budiman,Gayungan,6282251194769,36,Akupunktur Slimming - Full Body (Complete),2026-10-13,13:00,True,2026-10
+450,Tika Hidayat,Karangpilang,6287796323978,22,Akupunktur Badan - Keluhan Ringan,2026-10-14,15:30,True,2026-10
+451,Lukman Santoso,Tandes,6287810132767,37,Totok Wajah,2026-10-16,14:00,True,2026-10
+452,Indah Setiawan,Wonokromo,6281308668552,37,Facial 60 Menit,2026-10-17,12:00,True,2026-10
+453,Tika Santoso,Sukolilo,6287751997680,32,Akupunktur Wajah - Basic Treatment,2026-10-17,12:30,True,2026-10
+454,Alya Setiawan,Karangpilang,6285207895215,3,Pijat Bayi dan Anak,2026-10-18,09:00,True,2026-10
+455,Tari Wulandari,Sambikerep,6285299148465,25,Akupunktur Slimming - Full Body (Complete),2026-10-18,12:30,True,2026-10
+456,Bima Santoso,Sawahan,6287881341072,4,Pijat Bayi dan Anak,2026-10-19,10:30,True,2026-10
+457,Novi Nugroho,Darmo,6281285682247,26,Akupunktur Wajah - Basic Treatment,2026-10-19,15:00,True,2026-10
+458,Dian Wijaya,Sambikerep,6287810347286,30,Akupunktur Slimming - Perut,2026-10-20,09:30,True,2026-10
+459,Sinta Prasetyo,Sambikerep,6287896822078,36,Akupunktur Wajah - Ultimate Full Face,2026-10-20,14:30,True,2026-10
+460,Aditya Budiman,Waru,6287883865305,8,Pijat Bayi dan Anak,2026-10-20,13:30,True,2026-10
+461,Tika Lestari,Rungkut,6285733182586,28,Akupunktur Slimming - Full Body (Complete),2026-10-22,13:30,True,2026-10
+462,Yanti Prasetyo,Sawahan,6281209746006,38,Akupunktur Slimming - Perut,2026-10-22,10:00,True,2026-10
+463,Tika Lestari,Rungkut,6285733182586,28,Akupunktur Slimming - Paha,2026-10-26,16:00,True,2026-10
+464,Siti Prasetyo,Driyorejo,6288132499863,49,Akupunktur Wajah - Ultimate Full Face,,14:00,True,
+465,Yanti Prasetyo,Sawahan,6281209746006,38,Akupunktur Slimming - Perut,2026-10-27,09:30,True,2026-10
+466,Yanti Prasetyo,,6281209746006,38,,2026-10-27,14:00,True,2026-10
+467,Intan Utami,Gedangan,6288126371200,32,Bekam Basah,2026-10-27,13:00,True,2026-10
+468,Sari Pratama,Gayungan,6281343482940,35,Akupunktur Wajah - Basic Treatment,2026-10-28,10:00,True,2026-10
+469,Nurul Maulana,Rungkut,6285763293425,,Akupunktur Badan - Keluhan Ringan,2026-10-28,11:00,True,2026-10
+470,Rahma Budiman,Darmo,,39,Akupunktur Badan - Keluhan Sedang,2026-10-28,10:00,True,2026-10
+471,Maya Nugroho,Sawahan,,43,Massage Full Body,2026-10-28,12:30,True,2026-10
+472,Agus Santoso,Menganti,6288164541185,46,Laserpunktur,2026-11-01,14:30,True,2026-11
+473,Aisyah Sulistyo,Gubeng,6281311940180,6,,2026-11-01,07:00,True,2026-11
+474,Nurul Maulana,Rungkut,6285763293425,58,Akupunktur Badan - Keluhan Ringan,2026-11-02,10:30,True,2026-11
+475,Alya Prasetyo,Wiyung,6287859412644,,Pijat Bayi dan Anak,2026-11-03,11:30,True,2026-11
+476,Yanti Setiawan,Sambikerep,6287746221115,53,Akupunktur Wajah - Basic Treatment,2026-11-03,15:00,True,2026-11
+477,Intan Utami,Gedangan,,32,Akupunktur Badan - Keluhan Sedang,2026-11-04,12:30,True,2026-11
+478,Intan Utami,Gedangan,6288126371200,32,Akupunktur Badan - Keluhan Sedang,2026-11-04,12:30,True,2026-11
+479,Bambang Wijaya,Karangpilang,6287707605844,59,Akupunktur Badan - Keluhan Sedang,2026-11-04,12:30,True,2026-11
+480,Maya Wijaya,Wiyung,6285229130633,33,Akupunktur Badan - Keluhan Sedang,2026-11-04,15:30,True,2026-11
+481,Ayu Siregar,Darmo,6285218206086,29,Akupunktur Slimming - Lengan,2026-11-05,16:30,True,2026-11
+482,Gita Siregar,Gubeng,6282243729178,21,Totok Wajah,2026-11-05,15:00,True,2026-11
+483,Aisyah Sulistyo,Gubeng,6281311940180,6,Pijat Bayi dan Anak,2026-11-05,10:30,True,2026-11
+484,Nurul Santoso,Sawahan,6281397578637,43,Massage Full Body,2026-11-06,,True,2026-11
+485,Hadi Wijaya,Wonokromo,,51,Akupunktur Badan - Keluhan Ringan,2026-11-06,13:30,True,2026-11
+486,Yuni Firmansyah,Genteng,6282126749004,35,Akupunktur Wajah - Basic Treatment,2026-11-06,12:00,True,2026-11
+487,Bima Santoso,Sawahan,6287881341072,4,Pijat Bayi dan Anak,2026-11-07,14:00,True,2026-11
+488,Putri Santoso,Tambaksari,6282230949402,29,Akupunktur Slimming - Lengan,2026-11-07,15:30,True,2026-11
+489,Yanti Prasetyo,Sawahan,6281209746006,38,Akupunktur Slimming - Perut,2026-11-08,09:00,True,2026-11
+490,Zidane Budiman,Gayungan,6285701777642,3,Pijat Bayi dan Anak,2026-11-08,10:30,True,2026-11
+491,Salsa Susanto,Bubutan,6287796056464,33,Laserpunktur,2026-11-09,11:30,True,2026-11
+492,Sari Suryani,Wonokromo,6282157002256,48,Akupunktur Badan - Keluhan Sedang,2026-11-09,09:00,True,2026-11
+493,Tono Maulana,Menganti,,29,Massage Full Body,2026-11-09,10:00,True,2026-11
+494,Tika Hidayat,Karangpilang,6287765431267,54,Akupunktur Badan - Keluhan Sedang,2026-11-10,12:30,True,2026-11
+495,Nurul Wulandari,Darmo,6285274070500,42,Bekam Basah,2026-11-10,09:30,True,2026-11
+496,Sinta Nugroho,Tambaksari,6287867082898,28,Akupunktur Wajah - Essential Rejuvenation,2026-11-10,09:00,True,2026-11
+497,Putra Budiman,Wonokromo,6281389591676,,Akupunktur Wajah - Basic Treatment,2026-11-12,10:30,True,2026-11
+498,Bella Prasetyo,Wonocolo,6285740241972,37,Akupunktur Wajah - Essential Rejuvenation,2026-11-12,14:30,True,2026-11
+499,Winda Suryani,Genteng,6282134005839,61,Laserpunktur,2026-11-12,12:30,True,2026-11
+500,Faisal Nugroho,Sambikerep,,47,Akupunktur Wajah - Basic Treatment,2026-11-13,15:30,True,2026-11
+501,Gilang Purnomo,Wonokromo,6281220328584,32,Akupunktur Slimming - Paha,,09:00,True,
+502,Gilang Purnomo,Wonokromo,6281220328584,32,Akupunktur Slimming - Paha,2026-11-13,15:30,True,2026-11
+503,Putra Hidayat,Wiyung,6281252544320,36,,2026-11-13,11:30,True,2026-11
+504,Dimas Hartono,,6281208266603,39,Massage Full Body,2026-11-13,15:30,True,2026-11
+505,Hadi Wijaya,Wonokromo,6285230618413,51,Akupunktur Badan - Keluhan Ringan,2026-11-14,,True,2026-11
+506,Sinta Nugroho,Tambaksari,6287867082898,28,Akupunktur Wajah - Essential Rejuvenation,2026-11-14,13:00,True,2026-11
+507,Heri Wijaya,Kebomas,6285700095140,58,Massage Full Body,2026-11-14,15:30,True,2026-11
+508,Rahma Pratama,Gubeng,6287783079889,49,Akupunktur Badan - Keluhan Ringan,2026-11-14,09:30,True,2026-11
+509,Yanti Prasetyo,,6281209746006,,Akupunktur Slimming - Perut,2026-11-15,09:30,True,2026-11
+510,Nurul Maulana,Rungkut,6285763293425,58,Akupunktur Badan - Keluhan Ringan,2026-11-16,09:00,True,2026-11
+511,Maya Nugroho,Sawahan,6285784511625,43,Massage Full Body,2026-11-16,14:00,True,2026-11
+512,Ayu Siregar,Darmo,6285218206086,29,Akupunktur Slimming - Lengan,2026-11-16,16:30,True,2026-11
+513,Ayu Siregar,Darmo,6285218206086,29,Akupunktur Slimming - Lengan,2026-11-16,14:30,True,2026-11
+514,Tika Hidayat,Karangpilang,6287765431267,54,Akupunktur Badan - Keluhan Sedang,2026-11-16,11:30,True,2026-11
+515,Zahra Firmansyah,Jambangan,6281262101972,22,Akupunktur Wajah - Advanced Lifting,2026-11-17,10:00,True,2026-11
+516,Tika Hidayat,Karangpilang,6287765431267,54,Akupunktur Badan - Keluhan Sedang,2026-11-17,09:00,True,2026-11
+517,Rangga Gunawan,Gayungan,6282224881367,40,Bekam Basah,2026-11-17,15:00,True,2026-11
+518,Maya Suryani,Lakarsantri,6288180106663,54,Akupunktur Badan - Keluhan Sedang,2026-11-17,,True,2026-11
+519,Salsa Susanto,Bubutan,6287796056464,33,Akupunktur Badan - Keluhan Ringan,2026-11-18,09:30,True,2026-11
+520,Andi Pratama,Sukomanunggal,6288115089685,21,Facial 60 Menit,2026-11-18,09:30,True,2026-11
+521,Nurul Wulandari,Jambangan,6287855246742,70,Akupunktur Badan - Keluhan Sedang,2026-11-18,12:30,True,2026-11
+522,Putri Mahendra,Asemrowo,6285749897409,37,Akupunktur Wajah - Basic Treatment,2026-11-19,13:00,True,2026-11
+523,Sinta Prasetyo,Sambikerep,6287896822078,36,Akupunktur Wajah - Essential Rejuvenation,2026-11-20,15:30,True,2026-11
+524,Yanti Prasetyo,Sawahan,6281209746006,38,Akupunktur Slimming - Perut,2026-11-20,12:00,True,2026-11
+525,Eka Kusuma,,6288167874567,68,Akupunktur Badan - Keluhan Sedang,2026-11-20,09:30,True,2026-11
+526,Ayu Siregar,Darmo,6285218206086,29,Akupunktur Slimming - Lengan,,10:00,True,
+527,Putri Mahendra,Asemrowo,6285749897409,37,Akupunktur Wajah - Basic Treatment,2026-11-21,09:00,True,2026-11
+528,Rina Setiawan,Dukuh Pakis,6282258746555,24,Akupunktur Wajah - Basic Treatment,2026-11-22,15:00,True,2026-11
+529,Anisa Saputra,Gayungan,6281387219371,36,Akupunktur Slimming - Full Body (Complete),2026-11-22,10:30,True,2026-11
+530,Putri Rahmawati,Waru,6281291869890,47,Akupunktur Wajah - Basic Treatment,2026-11-22,13:00,True,2026-11
+531,Tono Gunawan,Driyorejo,6287873749495,53,Laserpunktur,,16:30,True,
+532,Gita Saputra,Karangpilang,6282282461702,35,Akupunktur Badan - Keluhan Ringan,2026-11-23,12:00,True,2026-11
+533,Sari Maulana,Wonokromo,6285290959077,45,Akupunktur Slimming - Full Body (Complete),2026-11-24,16:30,True,2026-11
+534,Rizky Wibowo,Wiyung,6285212352879,40,Akupunktur Badan - Keluhan Sedang,2026-11-24,15:30,True,2026-11
+535,Yuni Saputra,Dukuh Pakis,6281294519942,,Akupunktur Slimming - Full Body (Complete),2026-11-24,09:30,True,2026-11
+536,Sinta Nugroho,Tambaksari,6287867082898,28,Akupunktur Wajah - Essential Rejuvenation,2026-11-25,16:00,True,2026-11
+545,Tika Hidayat,Karangpilang,6287765431267,,Akupunktur Badan - Keluhan Sedang,2026-11-28,09:30,True,2026-11
+537,Rizky Wibowo,Wiyung,6285212352879,40,Akupunktur Badan - Keluhan Sedang,2026-11-25,15:00,True,2026-11
+538,Tika Hidayat,Karangpilang,6287765431267,54,Akupunktur Badan - Keluhan Sedang,2026-11-26,13:00,True,2026-11
+539,Rangga Gunawan,Gayungan,6282224881367,40,Bekam Basah,2026-11-26,14:30,True,2026-11
+540,Dian Santoso,Tandes,6282207758796,30,Akupunktur Slimming - Perut,2026-11-26,10:00,True,2026-11
+541,Nanda Gunawan,Asemrowo,6287724157996,58,Akupunktur Badan - Keluhan Ringan,2026-11-27,11:00,True,2026-11
+542,Siti Prasetyo,Driyorejo,6288132499863,49,Akupunktur Wajah - Ultimate Full Face,2026-11-28,15:30,True,2026-11
+543,Nanda Gunawan,Asemrowo,6287724157996,58,Akupunktur Badan - Keluhan Ringan,2026-11-28,16:00,True,2026-11
+544,Citra Santoso,Jambangan,6287832808597,36,Akupunktur Badan - Keluhan Ringan,2026-11-28,13:30,True,2026-11
+546,Tono Gunawan,Driyorejo,6287873749495,53,Laserpunktur,2026-11-28,12:00,True,2026-11
+547,Novi Nugroho,Darmo,6281285682247,26,Akupunktur Wajah - Basic Treatment,2026-11-30,15:00,True,2026-11
+548,Adit Kurniawan,Genteng,6282176057449,61,Laserpunktur,2026-11-30,12:30,True,2026-11
+549,Dewi Wulandari,Sambikerep,6282159622889,35,Akupunktur Wajah - Essential Rejuvenation,2026-11-30,14:00,True,2026-11
+550,Naura Nugroho,Tenggilis Mejoyo,,4,Pijat Bayi dan Anak,2026-11-30,09:00,True,2026-11
+551,Citra Santoso,Jambangan,6287832808597,36,Akupunktur Badan - Keluhan Ringan,2026-12-01,09:30,True,2026-12
+552,Zidane Budiman,Gayungan,6285701777642,3,Pijat Bayi dan Anak,2026-12-02,09:00,True,2026-12
+553,Dian Santoso,Tandes,6282207758796,30,Akupunktur Slimming - Perut,2026-12-02,10:30,True,2026-12
+554,Gilang Purnomo,Wonokromo,6281220328584,32,Akupunktur Slimming - Paha,2026-12-03,15:00,True,2026-12
+555,Naura Nugroho,Tenggilis Mejoyo,6281383840040,4,Pijat Bayi dan Anak,2026-12-03,,True,2026-12
+556,Ayu Siregar,Darmo,6285218206086,29,Akupunktur Slimming - Lengan,2026-12-05,12:00,True,2026-12
+557,Gilang Purnomo,Wonokromo,6281220328584,32,Akupunktur Slimming - Paha,2026-12-05,16:30,True,2026-12
+558,Dian Santoso,Tandes,6282207758796,30,Akupunktur Slimming - Perut,2026-12-05,09:00,True,2026-12
+559,Nanda Gunawan,Asemrowo,6287724157996,58,Akupunktur Badan - Keluhan Ringan,2026-12-05,13:00,True,2026-12
+560,Adit Kurniawan,Genteng,6282176057449,61,Laserpunktur,2026-12-06,11:30,True,2026-12
+561,Adit Kurniawan,Genteng,6282176057449,61,Laserpunktur,2026-12-08,12:00,True,2026-12

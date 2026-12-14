@@ -1,0 +1,4 @@
+tabel,baris_sebelum,baris_sesudah,missing_sebelum,missing_sesudah,duplikat_sesudah
+data_rekam_medis,312,300,443,680,0
+data_transaksi,557,549,153,212,0
+data_pelanggan,569,561,80,135,0

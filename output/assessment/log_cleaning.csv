@@ -1,0 +1,89 @@
+tabel,kolom,sel_berubah,aksi
+rekam_medis,nomor_rm,7,format baku SA-0000
+rekam_medis,nama_lengkap,17,"trim, hapus gelar (Sdr./Ibu), Title Case"
+rekam_medis,jenis_kelamin,42,P/L/Wanita/Pria/... -> Perempuan/Laki-laki
+rekam_medis,no_hp,272,format 62xxxxxxxxxx; nomor palsu/terpotong -> NaN
+rekam_medis,tanggal_lahir,88,parse aneka format tanggal
+rekam_medis,tanggal_kunjungan_pertama,80,parse aneka format tanggal
+rekam_medis,tanggal_validasi,67,parse aneka format tanggal
+rekam_medis,tanggal_kunjungan_pertama,2,tanggal di luar rentang operasional -> NaT
+rekam_medis,umur,17,"ekstrak angka ('38thn'), rentang 0-100"
+rekam_medis,tingkat_nyeri,7,"ekstrak angka, rentang 0-10"
+rekam_medis,nadi,30,rentang 40-200 x/menit
+rekam_medis,suhu,28,"koma->titik, perbaiki 366/3.65, rentang 35-40.5"
+rekam_medis,jumlah_jarum,13,rentang 0-120
+rekam_medis,durasi_terapi,18,"ekstrak angka, rentang 10-180"
+rekam_medis,"tekanan_darah->sistol,diastol",289,"pecah menjadi 2 kolom, validasi rentang"
+rekam_medis,electroacupuncture,300,Ya/Tdk/TRUE/1/0 -> boolean
+rekam_medis,moxibustion,300,Ya/Tdk/TRUE/1/0 -> boolean
+rekam_medis,persetujuan_tindakan,303,Ya/Tdk/TRUE/1/0 -> boolean
+rekam_medis,nama_terapis,15,A/B/C/Ters. B -> Terapis A/B/C
+rekam_medis,pekerjaan,15,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,keluhan_utama,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,sejak_kapan_keluhan_dirasakan,4,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,lokasi_keluhan,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,keluhan_penyerta,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,riwayat_penyakit_dahulu,10,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,riwayat_alergi,7,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,obat_yang_sedang_dikonsumsi,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,riwayat_terapi_sebelumnya,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,pemeriksaan_fisik,5,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,pemeriksaan_lidah_nadi,7,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,diagnosis_kerja_diagnosis_tcm,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,jenis_terapi,4,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,nama_layanan,12,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,titik_akupunktur_area_tindakan,10,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,tindakan_tambahan,3,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,respons_pasien_setelah_terapi,8,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,perubahan_keluhan,7,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,efek_samping_reaksi,6,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,rencana_terapi_berikutnya,9,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,edukasi_pasien,3,"standardisasi kategori (trim, kapitalisasi, spasi)"
+rekam_medis,alamat,26,standardisasi kategori + koreksi typo
+rekam_medis,tanda_tangan_pasien,14,varian 'simulasi/tidak berlaku' -> satu nilai baku
+rekam_medis,tanda_tangan_terapis,15,varian 'simulasi/tidak berlaku' -> satu nilai baku
+rekam_medis,nama_pasien_untuk_validasi,13,"trim, Title Case, hapus gelar"
+rekam_medis,tarif_layanan,37,Rp/rb/titik/koma -> angka
+rekam_medis,biaya_home_service,14,Rp/rb/titik/koma -> angka
+rekam_medis,biaya_home_service,3,di luar 0 / Rp10.000-Rp25.000 -> NaN
+rekam_medis,tarif_layanan,3,outlier (x5 / <=1/5 modus layanan) diganti modus tarif layanan
+rekam_medis,tarif_layanan,9,missing diisi modus tarif per nama_layanan
+rekam_medis,umur,12,missing diisi dari tanggal lahir
+rekam_medis,(baris),10,baris duplikat penuh dihapus; kunjungan dengan nomor_rm sama dipertahankan
+rekam_medis,(baris),2,nomor_rm kembar dihapus (simpan baris yang paling lengkap)
+transaksi,nomor_rm,8,format baku SA-0000
+transaksi,nama_customer,24,"trim, Title Case, hapus gelar"
+transaksi,nama_customer,23,kosong/tidak lengkap -> diisi dari rekam medis via nomor_rm
+transaksi,tanggal_transaksi,124,parse aneka format tanggal
+transaksi,tanggal_kunjungan,123,parse aneka format tanggal
+transaksi,tanggal_transaksi,13,kosong -> diasumsikan sama dengan tanggal_kunjungan (di-flag)
+transaksi,nama_layanan,13,standardisasi kategori + koreksi typo
+transaksi,metode_pembayaran,67,"varian (qr/cash/trf/edc, ...) -> QRIS/Tunai/Debit/Transfer"
+transaksi,status_pembayaran,67,"varian (paid/sudah bayar/dp, ...) -> Lunas/Sebagian/Belum dibayar"
+transaksi,nama_terapis,27,A/B/C/Ters. B -> Terapis A/B/C
+transaksi,keterangan,11,standardisasi teks keterangan
+transaksi,tarif_layanan,66,Rp/rb/titik/koma -> angka
+transaksi,biaya_home_service,29,Rp/rb/titik/koma -> angka
+transaksi,total_pembayaran,55,Rp/rb/titik/koma -> angka
+transaksi,jumlah_dibayar,44,Rp/rb/titik/koma -> angka
+transaksi,sisa_pembayaran,6,Rp/rb/titik/koma -> angka
+transaksi,total_pembayaran,2,nilai negatif -> NaN
+transaksi,sisa_pembayaran,7,nilai negatif -> NaN
+transaksi,jumlah_layanan,2,<=0 atau >12 -> NaN
+transaksi,biaya_home_service,5,di luar 0 / Rp10.000-Rp25.000 -> NaN
+transaksi,tarif_layanan,4,outlier (x5 / <=1/5 modus layanan) diganti modus tarif layanan
+transaksi,tarif_layanan,17,missing diisi modus tarif per nama_layanan
+transaksi,total_pembayaran,2,"total = 0 padahal tarif > 0 -> NaN, lalu diisi dari tarif x jumlah + home service"
+transaksi,total_pembayaran,17,missing diisi tarif x jumlah + home service (hanya jika semua komponen diketahui)
+transaksi,sisa_pembayaran,34,kosong/negatif -> diisi total - dibayar (min 0); nilai sah dipertahankan
+transaksi,status_pembayaran,10,missing diisi dari jumlah_dibayar vs total
+transaksi,(baris),8,baris duplikat penuh dihapus; ID transaksi berulang ditandai untuk review
+booking,no_sumber,569,"kolom 'no' diganti nama 'no_sumber' (nomor urut file mentah, untuk telusur)"
+booking,nama,26,"trim, hapus gelar, Title Case"
+booking,alamat,45,standardisasi kategori + koreksi typo
+booking,kontak,495,format 62xxxxxxxxxx; terpotong -> NaN
+booking,usia,26,"ekstrak angka, rentang 0-100"
+booking,jenis_layanan,14,standardisasi kategori + koreksi typo
+booking,tanggal_booking,126,parse aneka format tanggal
+booking,jam_booking,551,"aneka format jam -> HH:MM, jam operasional 07-21"
+booking,(baris),8,baris duplikat penuh dihapus; booking dengan atribut sama dipertahankan untuk review
