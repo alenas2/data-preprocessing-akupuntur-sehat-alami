@@ -1,0 +1,9 @@
+metrik,nilai
+total_hari_kunjungan,546.0
+dilabeli (bisa diamati),483.0
+tidak dilabeli (censored),63.0
+kembali dalam 30 hari (1),202.0
+tidak kembali (0),281.0
+persen kembali,41.8
+median selisih ke kunjungan berikutnya (hari),10.0
+pasien unik dilabeli,265.0
